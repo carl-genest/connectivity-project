@@ -1,0 +1,12 @@
+# Normalize line endings across Windows (QGIS) and WSL/Linux/macOS (Python/Julia/Bash)
+* text=auto eol=lf
+
+*.py text eol=lf
+*.jl text eol=lf
+*.sh text eol=lf
+*.ini text eol=lf
+*.csv text eol=lf
+*.sql text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf

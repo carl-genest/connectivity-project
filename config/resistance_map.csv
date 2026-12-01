@@ -1,0 +1,24 @@
+code_rcl_a,desc_rcl_a,land_cover_en,resistance_baseline,resistance_barrier_heavy,resistance_ag_permissive,ecological_rationale,citation
+11,Forêt de feuillus,Deciduous forest,1,1,1,Optimal closed-canopy dispersal habitat for forest-interior mammals (Fisher proxy),Albert et al. (2017) Conserv. Biol.; LaPoint et al. (2013) Landsc. Ecol.
+9,Forêt mixte,Mixed forest,1,1,1,Optimal closed-canopy forest cover with high structural complexity,Albert et al. (2017) Conserv. Biol.; Koen et al. (2012) Landsc. Ecol.
+10,Forêt de conifères,Coniferous forest,2,2,2,High-quality canopy cover providing shelter and thermal protection,Koen et al. (2012) Landsc. Ecol.; LaPoint et al. (2013) Landsc. Ecol.
+20,Marécage,Forested swamp / riparian wetland,5,5,5,Wooded riparian corridors act as key stepping stones in agricultural matrices,Albert et al. (2017) Conserv. Biol.; Rayfield et al. (2016)
+16,Coupe et régénération,Regenerating forest / cutover,15,20,10,Partial woody cover; moderate permeability for dispersing mammals,Koen et al. (2012) Landsc. Ecol.
+7,Arbustaie,Shrubland,20,30,15,Woody shrub cover offers partial concealment during dispersal,Albert et al. (2017) Conserv. Biol.
+6,Friche,Fallow field / old-field shrubland,25,35,15,Early-successional vegetation; useful stepping-stone matrix,Albert et al. (2017) Conserv. Biol.
+17,Tourbière,Peatland / bog,30,40,25,Open-to-treed wetland; moderate resistance due to wet substrate,Koen et al. (2012) Landsc. Ecol.
+28,Prairie,Grassland / wet meadow,35,50,20,Open herbaceous cover with limited overhead canopy,Albert et al. (2017) Conserv. Biol.
+22,Marais,Marsh,40,60,30,Emergent wetland; semi-permeable for terrestrial mammals,Koen et al. (2012) Landsc. Ecol.
+3,Fourrage,Hay / perennial pasture,50,75,25,Low-intensity perennial agriculture; more permeable than annual row crops,Albert et al. (2017) Conserv. Biol.
+24,Lichenais,Lichen heath,100,120,80,Open exposed ground with minimal cover,Koen et al. (2012) Landsc. Ecol.
+5,Culture à interligne étroit,Narrow-row crops (cereals),120,180,60,Seasonal cover crops; moderate-high dispersal resistance,Albert et al. (2017) Conserv. Biol.
+1,Agriculture indifférenciée,Undifferentiated agriculture,150,220,75,General agricultural matrix with limited woody structure,Albert et al. (2017) Conserv. Biol.
+2,Autre culture,Other crops,150,220,75,Cultivated fields with high exposure to predation,Albert et al. (2017) Conserv. Biol.
+4,Culture à grand interligne,Wide-row crops (corn / soy),200,300,100,Intensive annual row-crop monoculture; high exposure and resistance,Albert et al. (2017) Conserv. Biol.; Koen et al. (2012)
+29,Sol nu et lande,Bare ground / heath,200,300,150,Exposed terrain lacking protective cover,Koen et al. (2012) Landsc. Ecol.
+25,Sol dénudé,Bare soil / quarry,250,400,200,Disturbed bare substrate; strong avoidance by forest-interior species,Albert et al. (2017) Conserv. Biol.
+12,Eau,Water (streams / rivers),400,600,300,Major aquatic filter (Richelieu River); crossable rarely or via ice/bridges,Koen et al. (2012) Landsc. Ecol.; Bowman et al. (2020)
+14,Plan d'eau,Waterbody (lakes / wide rivers),400,600,300,Open waterbody acting as strong dispersal filter for terrestrial mammals,Koen et al. (2012) Landsc. Ecol.; Bowman et al. (2020)
+26,Neige et glace permanentes,Permanent snow / ice,500,700,400,Non-habitat barrier,Koen et al. (2012) Landsc. Ecol.
+99,Non classifié,Unclassified,500,500,500,Conservative high-resistance fallback for unclassified pixels,Default conservative assignment
+15,Anthropique,Urban / developed land,600,900,500,High-density built environment with high mortality risk and fragmentation,Albert et al. (2017) Conserv. Biol.; LaPoint et al. (2013)
